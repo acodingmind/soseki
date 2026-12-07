@@ -23,7 +23,7 @@ email-validator==2.4.0
 
 # Utilities
 psutil==7.2.2
-PyYAML==6.0.3
+PyYAML==6.0.4
 textile==4.0.5
 MarkupSafe==3.0.4
 requests==2.34.2
