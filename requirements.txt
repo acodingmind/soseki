@@ -36,5 +36,5 @@ requests==2.34.2
 # urllib3: CVE-2026-97687, CVE-2026-97688, CVE-2026-97689
 # certifi: GHSA-6q48-6c7w-9gw2 (distrusted emSign ECC Root CA - G3)
 Werkzeug>=3.1.9
-urllib3>=2.8.0
+urllib3>=2.8.1
 certifi>=2026.10.18
