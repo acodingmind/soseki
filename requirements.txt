@@ -15,7 +15,7 @@ SQLAlchemy-Utils==0.43.0
 PyMySQL==1.2.4
 
 # Scheduling
-APScheduler==3.11.3
+APScheduler==3.11.4
 
 # Forms and validation
 WTForms==3.2.2
